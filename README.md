@@ -2,6 +2,8 @@
 
 我正在用 Substance 3D Painter 学习机器人材质制作，也在探索怎样用 AI 帮自己学得更扎实。
 
+[进入我的材质练习室 ↗](https://duolaxian-code.github.io/ai-learning-workflow/) · 在线调节粗糙度，查看知识卡片与练习进度。
+
 **最近在做** · 把同一块机器人护甲放在固定灯光下，比较粗糙度和金属度对反射的影响。
 
 | 学习笔记 | 内容 |
